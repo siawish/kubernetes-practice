@@ -1,6 +1,4 @@
 apiVersion: apps/v1
-kind: apiVersion: apps/v1
-kind: ReplicaSet
 metadata:
   name: myreplicaset
   labels:
@@ -9,7 +7,7 @@ spec:
   selector:
     matchLabels:
       app: myapp
-  replicas: 3
+  replicas: 2
   template:
     metadata:
       name: nginx-2
