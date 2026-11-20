@@ -4,7 +4,7 @@ metadata:
   name: voting-app-deploy
   labels:
     name: voting-app-deploy
-    app: dempo-voting-app
+    app: demo-voting-app
 spec:
   replicas: 1
   selector:
